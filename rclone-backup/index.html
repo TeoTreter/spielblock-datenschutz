@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Datenschutzhinweise – rclone Google-Drive-Backup</title>
+<style>
+:root{color-scheme:light;--ink:#202735;--muted:#5e6878;--line:#e4e8ee;--bg:#f6f8fb;--accent:#315ea8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:860px;margin:40px auto;padding:36px 42px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 35px #14233c0f}
+h1{line-height:1.2;margin:.1em 0 .4em;font-size:2rem}h2{margin:2em 0 .5em;font-size:1.25rem}p,li{color:#354052}.sub,.meta{color:var(--muted)}a{color:var(--accent)}footer{border-top:1px solid var(--line);margin-top:2.5em;padding-top:1em;color:var(--muted);font-size:.9rem}
+@media(max-width:600px){main{margin:0;padding:26px 20px;border:0;border-radius:0}h1{font-size:1.65rem}}
+</style>
+</head>
+<body><main>
+<h1>Datenschutzhinweise</h1>
+<p class="sub"><strong>rclone – persönliche Sicherung von Google-Drive-Dateien auf eigener Infrastruktur</strong></p>
+<p class="meta">Stand: 27. Dezember 2026</p>
+
+<p>Diese Datenschutzhinweise beschreiben ausschließlich die Datenverarbeitung bei meiner persönlichen, nicht öffentlich angebotenen Nutzung von rclone zur Sicherung und Verwaltung meiner eigenen Google-Drive-Dateien. Es handelt sich nicht um eine kommerzielle Anwendung und nicht um einen Dienst für andere Nutzer.</p>
+
+<h2>1. Verantwortlicher</h2>
+<p>Verantwortlich für diese konkrete Nutzung und die damit verbundene Verarbeitung personenbezogener Daten ist:</p>
+<p><strong>Steffen Waldvogel</strong><br>
+E-Mail: <a href="mailto:nur-fuer-werbung@gmx.de">nur-fuer-werbung@gmx.de</a></p>
+
+<h2>2. Eingesetzte Software und Infrastruktur</h2>
+<p>Für die Sicherung wird die quelloffene Software rclone eingesetzt. rclone wird lokal auf einem selbst betriebenen Raspberry Pi ausgeführt und über eine OAuth-2.0-Verbindung mit meinem eigenen Google-Konto verbunden. Die Software wird nicht als Webdienst bereitgestellt und andere Personen können sie über diese Einrichtung nicht nutzen.</p>
+<p>Die Datenschutzhinweise beziehen sich auf meine konkrete Konfiguration. Sie sind keine Datenschutzerklärung des rclone-Projekts oder von Google.</p>
+
+<h2>3. Welche Google-Daten verarbeitet werden</h2>
+<p>Je nach den in rclone ausgeführten Befehlen und der eingerichteten Verbindung kann rclone auf Google Drive zugreifen, um Dateien und Ordner aufzulisten, Dateiinhalte und Metadaten abzurufen, Dateien hochzuladen, zu aktualisieren oder zu löschen. Verarbeitet werden können daher insbesondere:</p>
+<ul>
+<li>Dateiinhalte, Dateinamen, Ordnernamen und Dateimetadaten,</li>
+<li>Informationen zu Dateien und Ordnern, etwa Änderungszeitpunkte, Größen und Dateitypen,</li>
+<li>OAuth-Zugriffsdaten, die Google zur Autorisierung des Zugriffs ausstellt.</li>
+</ul>
+<p>Es werden nur Daten verarbeitet, die für die von mir selbst gestarteten oder eingerichteten Sicherungs-, Synchronisations- und Wiederherstellungsvorgänge erforderlich sind.</p>
+
+<h2>4. Zwecke und Rechtsgrundlage</h2>
+<p>Die Verarbeitung dient ausschließlich dazu, eigene Dateien aus Google Drive auf eigener Infrastruktur zu sichern, Sicherungskopien zu verwalten und Dateien bei Bedarf wiederherzustellen. Die Verarbeitung erfolgt im Rahmen meiner persönlichen Nutzung. Soweit die Datenschutz-Grundverordnung auf einzelne Verarbeitungsvorgänge Anwendung findet, ist die Rechtsgrundlage abhängig vom jeweiligen Vorgang und den Umständen der persönlichen Nutzung.</p>
+
+<h2>5. Speicherung und Übertragung</h2>
+<p>Die Übertragung erfolgt direkt zwischen Google Drive und dem von mir betriebenen Raspberry Pi beziehungsweise den von mir konfigurierten Speicherzielen. Die Verbindung zu Google-Diensten erfolgt über die von Google und rclone bereitgestellten Schnittstellen und Transportmechanismen. Ein eigener Vermittlungsserver oder ein von mir betriebener Cloud-Dienst wird hierfür nicht eingesetzt.</p>
+<p>OAuth-Zugangsdaten werden lokal in der rclone-Konfigurationsdatei auf dem Raspberry Pi gespeichert. Diese Datei ermöglicht rclone, die eingerichteten Verbindungen zu verwenden. Sie wird nicht absichtlich veröffentlicht oder an unbeteiligte Dritte weitergegeben. Der Zugriff auf den Raspberry Pi und die Sicherungsziele wird von mir selbst verwaltet.</p>
+<p>Die Sicherungskopien werden auf den von mir ausgewählten Speicherzielen abgelegt. Ob und wie lange einzelne Dateien gespeichert bleiben, richtet sich nach meiner rclone-Konfiguration und den von mir ausgeführten Sicherungs-, Synchronisations- und Löschvorgängen. Eine zusätzliche Verschlüsselung der gespeicherten Dateien wird durch diese Datenschutzhinweise nicht zugesichert; sie hängt von einer gegebenenfalls gesondert eingerichteten Verschlüsselungskonfiguration ab.</p>
+
+<h2>6. Empfänger und Weitergabe</h2>
+<p>Die Dateien werden nicht verkauft und nicht zu Werbezwecken genutzt. Ich gebe die über rclone abgerufenen Dateiinhalte nicht an weitere Dritte weiter. Google verarbeitet Daten im Rahmen des Google-Drive-Dienstes und der OAuth-Autorisierung nach den eigenen Datenschutzbestimmungen. Die Nutzung von Google Drive unterliegt zusätzlich den Vertrags- und Datenschutzbedingungen von Google.</p>
+<p>Weitere Informationen: <a href="https://policies.google.com/privacy?hl=de" rel="noopener noreferrer">Datenschutzerklärung von Google</a>.</p>
+
+<h2>7. Speicherdauer und Löschung</h2>
+<p>Dateien bleiben auf den jeweiligen Speicherzielen, bis ich sie dort lösche oder eine konfigurierte Aufbewahrungs- beziehungsweise Bereinigungsregel greift. Lokale Sicherungskopien kann ich auf dem jeweiligen Gerät löschen. Die OAuth-Autorisierung kann ich in meinem Google-Konto widerrufen. Nach einem Widerruf kann rclone bis zur erneuten Autorisierung nicht mehr auf das betreffende Google-Konto zugreifen.</p>
+
+<h2>8. Sicherheit</h2>
+<p>Der Raspberry Pi und die Speicherziele werden von mir selbst administriert. Ich beschränke den Zugriff auf die Geräte und die rclone-Konfiguration auf berechtigte Personen. Da OAuth-Zugangsdaten den Zugriff auf Google Drive ermöglichen können, behandle ich die rclone-Konfigurationsdatei vertraulich und veröffentliche weder diese Datei noch darin enthaltene Tokens oder Secrets.</p>
+
+<h2>9. Rechte und Kontakt</h2>
+<p>Soweit die Datenschutz-Grundverordnung auf die konkrete Verarbeitung Anwendung findet, können betroffene Personen ihre gesetzlichen Datenschutzrechte geltend machen. Anfragen können an die oben genannte E-Mail-Adresse gerichtet werden. Außerdem besteht das Recht, sich bei einer zuständigen Datenschutz-Aufsichtsbehörde zu beschweren.</p>
+
+<h2>10. Änderungen</h2>
+<p>Diese Hinweise werden angepasst, wenn sich die eingesetzte Infrastruktur, die Art der Verarbeitung oder die rechtlichen Anforderungen ändern. Es gilt die jeweils hier veröffentlichte Fassung.</p>
+
+<footer>rclone – persönliche Google-Drive-Sicherung · Verantwortlicher: Steffen Waldvogel · <a href="mailto:nur-fuer-werbung@gmx.de">Kontakt</a></footer>
+</main></body></html>
